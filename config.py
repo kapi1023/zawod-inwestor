@@ -1,14 +1,15 @@
 CONFIG = {
     "symbols": [
-        # WIG20 — największe spółki
+        # WIG20 
         "cdr", "pko", "pkn", "pge", "peo", "ply", "dnp", "kgh", "ltp", "ale",
         "mbk", "cps", "lpp", "jsw", "pgn", "pzu", "tpe", "orn", "pkn", "ccc",
         
-        # mWIG40 — średnie spółki
+        # mWIG40 
         "asb", "bnpp", "bud", "col", "crm", "dom", "eco", "ena", "eur", "gig",
         "get", "grl", "hst", "ing", "krx", "mlp", "nea", "pul", "rvu", "sie",
         "syn", "tpe", "ten", "trn", "vot", "wph", "xpl", "zel", "zal", "zon",
-        # sWIG80 — mniejsze, często zmienne (dla testu strategii)
+        
+        # sWIG80
         "ago", "ats", "bmc", "bog", "cin", "crm", "cpg", "dvl", "elm", "fah",
         "hst", "ipo", "kty", "krm", "lbt", "mci", "mra", "mlc", "mst", "net",
         "nwg", "omn", "pra", "qqq", "rcs", "sel", "snk", "tln", "tpl", "unf",
